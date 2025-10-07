@@ -1,0 +1,22 @@
+<Window xmlns="https://github.com/avaloniaui"
+
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="AvoloniaSecondProject1.CreateAndChengeItem"
+		x:DataType="vm:MainWindowViewModel"
+		xmlns:vm="using:AvoloniaSecondProject1.ViewModels">
+
+	<Grid RowDefinitions="Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto" Background="#F08080">
+		<TextBlock Text="Название:" Grid.Row="0"/>
+		<TextBox Grid.Row="1" Width="150" Margin="0 0 2000 0" Name="NameText"/>
+		<TextBlock Text="Стоимость:" Grid.Row="2"/>
+		<TextBox Grid.Row="4" Width="150" Margin="0 0 2000 0" Name="CostText"/>
+		<TextBlock Text="Описание:" Grid.Row="5" />
+		<TextBox Grid.Row="6" Width="150" Height="68" Margin="0 0 2000 0" Name="DerscriptionText"/>
+		
+		
+		<Button Content="Save" Click="Button_Click11111111" Margin="200 0 0 0"/>
+	</Grid>
+</Window>
